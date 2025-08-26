@@ -40,19 +40,45 @@ This Go program anonymously reads Twitch chat for a specified user and triggers 
 
 Make sure you have Go installed (version 1.16 or higher recommended).
 
-1.  **Initialize Go Module:**
+This project includes a `Makefile` to simplify the build process for different operating systems.
+
+1.  **Initialize Go Module (if not already done):**
     ```bash
     go mod init chrisbot
     ```
-2.  **Clean up Dependencies:**
+    (You only need to run this once when setting up the project.)
+
+2.  **Tidy Go Module Dependencies (if not already done):**
     ```bash
     go mod tidy
     ```
-3.  **Build the Executable:**
-    ```bash
-    go build -o twitch_bot
-    ```
-    This will create an executable named `twitch_bot` in your current directory.
+    (You only need to run this once when setting up the project or after adding new dependencies.)
+
+3.  **Build using Makefile:**
+
+    *   **Build for Linux (default):**
+        ```bash
+        make linux
+        ```
+        This will create an executable named `twitch_bot`.
+
+    *   **Build for Windows:**
+        ```bash
+        make win
+        ```
+        This will create an executable named `twitch_bot.exe`.
+
+    *   **Build both Linux and Windows:**
+        ```bash
+        make all
+        ```
+        This will create both `twitch_bot` and `twitch_bot.exe`.
+
+    *   **Clean build artifacts:**
+        ```bash
+        make clean
+        ```
+        Removes the built executables.
 
 ## Running the Program
 
