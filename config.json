@@ -1,0 +1,7 @@
+{
+    "twitch_channel": "nerubicon",
+    "commands": {
+        "!red": "http://192.168.125.153/win&PL=12",
+        "!green": "http://192.168.125.153/win&PL=13"
+    }
+}
