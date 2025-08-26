@@ -1,0 +1,24 @@
+# Compiled executables
+twitch_bot
+twitch_bot.exe
+
+# Go build artifacts
+*.o
+*.a
+
+# Go module files (optional, go.mod is usually committed)
+# go.sum
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.#*
+
+# Log files
+*.log
+
+# Config file (if you don't want to commit your specific config)
+# config.json
